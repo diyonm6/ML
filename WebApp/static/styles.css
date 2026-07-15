@@ -1,0 +1,28 @@
+body {
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    background-color: peachpuff;
+    height: 400px;
+    width: 350px;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+input {
+    width: 95%;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+button {
+    background-color: gold;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 1px;
+}
